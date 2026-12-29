@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Aether Vanguard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="menu" class="overlay active">
+    <div class="menu-card">
+      <div class="brand">AETHER // VANGUARD</div>
+      <div class="kicker">LOST FRONTIER — EXPEDITION 04</div>
+      <h1>BREAK THE<br><span>VIOLET SIGNAL</span></h1>
+      <p class="mission">Elimina le forze corrotte e chiudi il condotto dimensionale.</p>
+      <button id="startBtn" class="primary">INIZIA ESPEDIZIONE <b>↗</b></button>
+      <div class="controls"><span>WASD</span> MUOVITI <i></i><span>MOUSE</span> MIRÀ <i></i><span>R</span> RICARICA</div>
+    </div>
+  </div>
+
+  <div id="hud">
+    <div class="top-left">
+      <div class="location">EUROPA // THESSALY</div>
+      <div id="objective"><b>MISSIONE</b><span>Distruggi i portali</span></div>
+    </div>
+    <div class="top-center">
+      <span id="waveLabel">ONDATA 1</span>
+      <div class="threat"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="bottom-left">
+      <div class="portrait"><div class="helmet"><b></b></div></div>
+      <div class="vitals">
+        <div class="shield-bar"><i id="shieldBar"></i><em>◈</em></div>
+        <div class="health-bar"><i id="healthBar"></i></div>
+      </div>
+      <div class="level"><b>LVL</b> 20</div>
+    </div>
+    <div class="bottom-right">
+      <div class="ammo"><strong id="ammo">42</strong><span>/ <b id="reserve">168</b></span></div>
+      <div class="weapon-name">VANTA <b>— ARC</b></div>
+    </div>
+    <div class="abilities">
+      <div class="ability" id="abilityGrenade"><span>Q</span><i></i><b>GRENADE</b></div>
+      <div class="ability super" id="abilitySuper"><span>F</span><i></i><b>SUPER</b></div>
+      <div class="ability" id="abilityDash"><span>SHIFT</span><i></i><b>PHASE</b></div>
+    </div>
+  </div>
+
+  <div id="crosshair"><i></i><i></i><i></i><i></i><b></b></div>
+  <div id="toast"></div>
+  <div id="gameEnd" class="overlay"><div class="end-card"><div class="kicker">ESPEDIZIONE COMPLETATA</div><h2 id="endTitle">VICTORY</h2><p id="endText"></p><button id="restartBtn" class="primary">GIOCA ANCORA <b>↗</b></button></div></div>
+
+  <div id="touch">
+    <div id="stick"><i></i></div>
+    <div class="touch-actions"><button id="touchGrenade">Q</button><button id="touchSuper">F</button><button id="touchShoot">●</button></div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
